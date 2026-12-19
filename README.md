@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/amrit-11022007/rubix"><img src="profile/cards/project-rubix-dark.svg" alt="rubix: A simple Unix shell written in C++ with the help of OS APIs." width="49%"></a> <a href="https://github.com/amrit-11022007/watchtower"><img src="profile/cards/project-watchtower-dark.svg" alt="watchtower: Synced from GitHub when fetched." width="49%"></a>
+  <a href="https://github.com/amrit-11022007/rubix"><img src="profile/cards/project-rubix-dark.svg" alt="rubix: A simple Unix shell written in C++ with the help of OS APIs." width="49%"></a> <a href="https://github.com/amrit-11022007/phishing-guard"><img src="profile/cards/project-watchtower-dark.svg" alt="watchtower: Synced from GitHub when fetched." width="49%"></a>
 </p>
 
 <p align="center">
