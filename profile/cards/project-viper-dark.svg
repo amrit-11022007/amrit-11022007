@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="214" viewBox="0 0 630 214" role="img" aria-label="viper — A toy compiler made with LLVM.">
+  <title>viper — A toy compiler made with LLVM.</title>
+  <style>
+    @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(data:font/woff2;base64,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) format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAPIABAAAAAAB6AAAANtAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGh4bHhxaBmA/U1RBVEwAXBEICoNcgxILFgABNgIkAygEIAWEJgcgDAcbJgbInoexG6KIMS0rF63wV0ao5Dx8X1ffuS+rM6ozPwAMiNVUD5f0SvqI/QBYAcirudznEjp6IFAFhgBeetnPTBWCrFKtBDSy/V9WyLcjKSsz/c81+a5F69O9Az8846MoKrxNI61xbUOtAMkSm01HBz7Bidv2ZrNj11hWiiSZJElHgg04krA2e3WBVoAQciGgRwYKvXQxLVoyuQg1alABhsAk/czRO0/Zjyo0ITZtmHBCHRXBRG2ccvqBDDXL3VpC6kwuidFJLW1LhzSRGpQEVsLi2CMd80CimcjDX2TFAgB36cfI/v3/LbJ/Y1Q/pjs/fZc0JH2AfmxCqEvoxIxBzOcfz6MJJ56zJ5vaCp1YZUKKdgCBBJGnQ6RtIH0PEjJ0YhHoxGoZ0EZdkuuHIdBQRoX6E9WXbquuqqwQ4KVDVLQFBegE1HE17kU3oBMAqSIqkhCIHkXRrU2X1q32N955J+LKd98tW95+m1aueL1sebFn+dZbO+PKN4rGa2wto8yKaJ1Km5tK5bArZcgV9tyi8U4MLzbbaHkzWJ/1QMxzi95NUrmn3H7zY91vvbfnznLXyfdH4sqjZcthVxwa1bzk+Fxx3/z7+UHN8eHFLB57sBAoXzQ1POvkixuXXLTYPtintGtK/tLpnV+EVWd9LXzwzL6vj5xl8okPLjqx6+0KeuTCwdHu87xR2+szxUW028Bb7+yqW47pnNw66X7S1nGJbRPvJ26zPcQ4sXdmu3/i9Bqj7AUv+k4+cVxq+eRV/08OvuKE1U9tJyyodtz0yctgkSuHPN2//9ND4tvSEBbkmjuUpUHAKpDGZB34GBPSlNrYaauv2dt21m/1LPsSPnzjgVvc6h+89vNfs6q+aWf2tZBLIPjJIG0z6P/bt352rkjbrCsyLJ1EppBtJBA14AOBwk3qnpQLZMVMQqkhE7VmHPKZAqGXP0jqDkFmimuoGWIXmvQwzOcGcYuCVrpAru4QtNVK8Ru1U4cNCMUe1Ri0RyY4sIIh4PDQOAbqR+0RqHRTCBUR04+QHVrGoHQCQuWUFpeWkpr0nUQ5ndG+qxjXr7LRws7X1w8gNMfoLQWntKTGnBYbhOniwGNmUYSIcQA59alCPILitwriIaTRlSUkcASIV7Uv7gChSHCviRsTIRairEoaCMXPRvVHa9cBAAA=) format('woff2');}
+    .mono-r { font-family: 'JetBrains Mono', monospace; font-weight: 400; }
+    .mono-b { font-family: 'JetBrains Mono', monospace; font-weight: 700; }
+    
+    .pj-body {
+      animation: pjIn 12s ease-in-out infinite;
+    }
+    @keyframes pjIn {
+      0%, 2% { opacity: 0; transform: translateY(6px); }
+      9%, 84% { opacity: 1; transform: translateY(0); }
+      91%, 100% { opacity: 0; transform: translateY(4px); }
+    }
+    .pj-sq {
+      transform-box: fill-box; transform-origin: center;
+      animation: pjPop 12s ease-in-out infinite;
+    }
+    @keyframes pjPop {
+      0%, 2% { opacity: 0.1; transform: scale(0.3); }
+      8%, 84% { opacity: 1; transform: scale(1); }
+      91%, 100% { opacity: 0.1; transform: scale(0.3); }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <rect x="0.75" y="0.75" width="628.5" height="212.5" rx="16" fill="#141108" stroke="#2E2612" stroke-width="1.5"/>
+  
+    <g class="pj-body" style="animation-delay:0.36s">
+      <rect x="36" y="34" width="14" height="14" rx="3.5" fill="#FFE14D"/>
+      <text x="62" y="48" class="mono-b" font-size="22" fill="#FCF8EC">viper</text>
+      
+      <g transform="translate(576, 33)" fill="none" stroke="#ADA183" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 12L12 4M6 4h6v6"/>
+  </g>
+      <line x1="36" y1="68" x2="594" y2="68" stroke="#2E2612" stroke-width="1"/>
+      <text x="36" y="96" class="mono-r" font-size="14.5" fill="#ADA183">A toy compiler made with LLVM.</text>
+      <rect x="36" y="151" width="13" height="13" rx="3.5" fill="#D9A10B"/>
+             <text x="58" y="162.5" class="mono-r" font-size="13.5" fill="#FCF8EC">C++</text>
+      
+      <rect x="544" y="146" width="50" height="24" rx="6" fill="#1C180C" stroke="#2E2612" stroke-width="1"/>
+      <text x="569" y="162" text-anchor="middle" class="mono-r" font-size="11.5" fill="#ADA183">LLVM</text>
+    
+      <rect x="490" y="146" width="46" height="24" rx="6" fill="#1C180C" stroke="#2E2612" stroke-width="1"/>
+      <text x="513" y="162" text-anchor="middle" class="mono-r" font-size="11.5" fill="#ADA183">C++</text>
+    
+    </g>
+    <g><rect x="36.0" y="188" width="15.9" height="7" rx="2" fill="#8F6A08" class="pj-sq" style="animation-delay:0.40s"/><rect x="55.9" y="188" width="15.9" height="7" rx="2" fill="#D9A10B" class="pj-sq" style="animation-delay:0.44s"/><rect x="75.9" y="188" width="15.9" height="7" rx="2" fill="#4E3A07" class="pj-sq" style="animation-delay:0.47s"/><rect x="95.8" y="188" width="15.9" height="7" rx="2" fill="#8F6A08" class="pj-sq" style="animation-delay:0.51s"/><rect x="115.7" y="188" width="15.9" height="7" rx="2" fill="#4E3A07" class="pj-sq" style="animation-delay:0.54s"/><rect x="135.6" y="188" width="15.9" height="7" rx="2" fill="#241E0E" class="pj-sq" style="animation-delay:0.58s"/><rect x="155.6" y="188" width="15.9" height="7" rx="2" fill="#D9A10B" class="pj-sq" style="animation-delay:0.61s"/><rect x="175.5" y="188" width="15.9" height="7" rx="2" fill="#241E0E" class="pj-sq" style="animation-delay:0.65s"/><rect x="195.4" y="188" width="15.9" height="7" rx="2" fill="#4E3A07" class="pj-sq" style="animation-delay:0.68s"/><rect x="215.4" y="188" width="15.9" height="7" rx="2" fill="#8F6A08" class="pj-sq" style="animation-delay:0.72s"/><rect x="235.3" y="188" width="15.9" height="7" rx="2" fill="#4E3A07" class="pj-sq" style="animation-delay:0.75s"/><rect x="255.2" y="188" width="15.9" height="7" rx="2" fill="#D9A10B" class="pj-sq" style="animation-delay:0.79s"/><rect x="275.1" y="188" width="15.9" height="7" rx="2" fill="#8F6A08" class="pj-sq" style="animation-delay:0.82s"/><rect x="295.1" y="188" width="15.9" height="7" rx="2" fill="#241E0E" class="pj-sq" style="animation-delay:0.86s"/><rect x="315.0" y="188" width="15.9" height="7" rx="2" fill="#4E3A07" class="pj-sq" style="animation-delay:0.89s"/><rect x="334.9" y="188" width="15.9" height="7" rx="2" fill="#8F6A08" class="pj-sq" style="animation-delay:0.93s"/><rect x="354.9" y="188" width="15.9" height="7" rx="2" fill="#D9A10B" class="pj-sq" style="animation-delay:0.96s"/><rect x="374.8" y="188" width="15.9" height="7" rx="2" fill="#241E0E" class="pj-sq" style="animation-delay:1.00s"/><rect x="394.7" y="188" width="15.9" height="7" rx="2" fill="#8F6A08" class="pj-sq" style="animation-delay:1.03s"/><rect x="414.6" y="188" width="15.9" height="7" rx="2" fill="#241E0E" class="pj-sq" style="animation-delay:1.06s"/><rect x="434.6" y="188" width="15.9" height="7" rx="2" fill="#4E3A07" class="pj-sq" style="animation-delay:1.10s"/><rect x="454.5" y="188" width="15.9" height="7" rx="2" fill="#D9A10B" class="pj-sq" style="animation-delay:1.14s"/><rect x="474.4" y="188" width="15.9" height="7" rx="2" fill="#4E3A07" class="pj-sq" style="animation-delay:1.17s"/><rect x="494.4" y="188" width="15.9" height="7" rx="2" fill="#241E0E" class="pj-sq" style="animation-delay:1.21s"/><rect x="514.3" y="188" width="15.9" height="7" rx="2" fill="#8F6A08" class="pj-sq" style="animation-delay:1.24s"/><rect x="534.2" y="188" width="15.9" height="7" rx="2" fill="#241E0E" class="pj-sq" style="animation-delay:1.28s"/><rect x="554.1" y="188" width="15.9" height="7" rx="2" fill="#D9A10B" class="pj-sq" style="animation-delay:1.31s"/><rect x="574.1" y="188" width="15.9" height="7" rx="2" fill="#8F6A08" class="pj-sq" style="animation-delay:1.35s"/></g>
+  
+</svg>

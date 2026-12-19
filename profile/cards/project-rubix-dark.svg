@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="630" height="214" viewBox="0 0 630 214" role="img" aria-label="rubix — A simple Unix shell written in C++ with the help of OS APIs.">
+  <title>rubix — A simple Unix shell written in C++ with the help of OS APIs.</title>
+  <style>
+    @font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:400;src:url(data:font/woff2;base64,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) format('woff2');}
+@font-face{font-family:'JetBrains Mono';font-style:normal;font-weight:700;src:url(data:font/woff2;base64,d09GMgABAAAAAAO4ABAAAAAAB4wAAANdAAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhwbHhxaBmA/U1RBVEwAXBEICoNMgnwLFgABNgIkAygEIAWEJgcgDAcbDgbIngNuywznpRNC1LqEMtdEM3xzvY8RKjkP3+9Xdu7r5j8BAhWVikJUCBaAJQCoyCigAWGDJAnXpbb/T+d+GsxXTakJphpSu9pBekVc326jTqIrs9hG/wP4w+7/svzCB2fjo030Oxz4cMaj98WNR72P9VuoaVH2vfwJpNHAE0zc2p3LajxqhSjJMUiSQ3KCaq4tUAcISUEgiKKq6zrU2IKyOvCQhxoQmMFyCLJnVrDEDn6IGTWlDHhRI5hYHiswZwUPBEI+QpkqSmKVJJ/mCOoVSPvTHABTYH4sgpjIAkhUsDD8RSaPBnBVTwO5f/8/Ifcv1D1RV94/J/VPX+jJVQhlCW0J0Jdgs9FEKCzdwFqpFkJbLnJCipYAgQRRTPWkOQDpO0jIoS1aoC0XE4HmypKinrohPKeBGspP1D664tC2TesFvkeIGi1AFbQFStgOnEZHoC0AqUZQ6dVEh+Ze7Vt3rGOXnoWiCtVCZkY2cO97tvyUPU9mLT8Oau+j6tID9jzMqCxXjWYpkxUy2cgWvyo6KUjoLDVJI2q605OstcV75u65dvvHHRq95zR7zdo7337noG2dZakx9jZlBxrsqZ/nObayLPe2Kxr6Gj3K7et2O3uuquV62d0l/gZjlqjGuKW4xqjIObFLsU1Qtu4x92Rt+NX5Oujo34fCK5vNLhXNehsrnw6PXxoVPSm+CVQV1E/0DaP18Um4w8T4+tEG/SABcVPwheehGXPb35KS3lrq5w4VXY1d1jr2dvwW6Xika0817pXeCIW3pOFtSP3RKKq0zgvlgKkgDcoF2WMopCH5v+sd/jv9h/7nQec+wutH187D6q8e/P5Q4amV/iwUJRB8X5TmCOQDh781V01zoMVBOb8MOqAUxFkDXglUHVN2Q1HA6+UkZPbLiXwF9T5kDF29YlJWjzlDzGFef11Y0FkBW9RXBCeo0x6LyuqxhTrV36glL0yD2bDsihEsK4TTSA8xMiFK6BE5eCzEzqEcZodp5MCsdBro8RwQzI4RQytGtOjJkNEEY/bOXKoSOVI36jj++t5cWI9B/C0FRowolzDqKtBPcOAxVXiYmR6HYGRzIkwwHr+VnAlB9HBIESmSEUKYOHXT4mA2kXbayBtTBRqLqyUGCPV3orblDwEAAA==) format('woff2');}
+    .mono-r { font-family: 'JetBrains Mono', monospace; font-weight: 400; }
+    .mono-b { font-family: 'JetBrains Mono', monospace; font-weight: 700; }
+    
+    .pj-body {
+      animation: pjIn 12s ease-in-out infinite;
+    }
+    @keyframes pjIn {
+      0%, 2% { opacity: 0; transform: translateY(6px); }
+      9%, 84% { opacity: 1; transform: translateY(0); }
+      91%, 100% { opacity: 0; transform: translateY(4px); }
+    }
+    .pj-sq {
+      transform-box: fill-box; transform-origin: center;
+      animation: pjPop 12s ease-in-out infinite;
+    }
+    @keyframes pjPop {
+      0%, 2% { opacity: 0.1; transform: scale(0.3); }
+      8%, 84% { opacity: 1; transform: scale(1); }
+      91%, 100% { opacity: 0.1; transform: scale(0.3); }
+    }
+  
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+  <rect x="0.75" y="0.75" width="628.5" height="212.5" rx="16" fill="#141108" stroke="#2E2612" stroke-width="1.5"/>
+  
+    <g class="pj-body" style="animation-delay:0.00s">
+      <rect x="36" y="34" width="14" height="14" rx="3.5" fill="#FFE14D"/>
+      <text x="62" y="48" class="mono-b" font-size="22" fill="#FCF8EC">rubix</text>
+      
+      <g transform="translate(576, 33)" fill="none" stroke="#ADA183" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 12L12 4M6 4h6v6"/>
+  </g>
+      <line x1="36" y1="68" x2="594" y2="68" stroke="#2E2612" stroke-width="1"/>
+      <text x="36" y="96" class="mono-r" font-size="14.5" fill="#ADA183">A simple Unix shell written in C++ with the help of OS</text><text x="36" y="120" class="mono-r" font-size="14.5" fill="#ADA183">APIs.</text>
+      <rect x="36" y="151" width="13" height="13" rx="3.5" fill="#D9A10B"/>
+             <text x="58" y="162.5" class="mono-r" font-size="13.5" fill="#FCF8EC">C++</text>
+      
+      <rect x="536" y="146" width="58" height="24" rx="6" fill="#1C180C" stroke="#2E2612" stroke-width="1"/>
+      <text x="565" y="162" text-anchor="middle" class="mono-r" font-size="11.5" fill="#ADA183">POSIX</text>
+    
+      <rect x="482" y="146" width="46" height="24" rx="6" fill="#1C180C" stroke="#2E2612" stroke-width="1"/>
+      <text x="505" y="162" text-anchor="middle" class="mono-r" font-size="11.5" fill="#ADA183">C++</text>
+    
+    </g>
+    <g><rect x="36.0" y="188" width="15.9" height="7" rx="2" fill="#D9A10B" class="pj-sq" style="animation-delay:0.10s"/><rect x="55.9" y="188" width="15.9" height="7" rx="2" fill="#241E0E" class="pj-sq" style="animation-delay:0.14s"/><rect x="75.9" y="188" width="15.9" height="7" rx="2" fill="#4E3A07" class="pj-sq" style="animation-delay:0.17s"/><rect x="95.8" y="188" width="15.9" height="7" rx="2" fill="#8F6A08" class="pj-sq" style="animation-delay:0.21s"/><rect x="115.7" y="188" width="15.9" height="7" rx="2" fill="#4E3A07" class="pj-sq" style="animation-delay:0.24s"/><rect x="135.6" y="188" width="15.9" height="7" rx="2" fill="#D9A10B" class="pj-sq" style="animation-delay:0.28s"/><rect x="155.6" y="188" width="15.9" height="7" rx="2" fill="#8F6A08" class="pj-sq" style="animation-delay:0.31s"/><rect x="175.5" y="188" width="15.9" height="7" rx="2" fill="#241E0E" class="pj-sq" style="animation-delay:0.35s"/><rect x="195.4" y="188" width="15.9" height="7" rx="2" fill="#4E3A07" class="pj-sq" style="animation-delay:0.38s"/><rect x="215.4" y="188" width="15.9" height="7" rx="2" fill="#8F6A08" class="pj-sq" style="animation-delay:0.42s"/><rect x="235.3" y="188" width="15.9" height="7" rx="2" fill="#D9A10B" class="pj-sq" style="animation-delay:0.45s"/><rect x="255.2" y="188" width="15.9" height="7" rx="2" fill="#241E0E" class="pj-sq" style="animation-delay:0.48s"/><rect x="275.1" y="188" width="15.9" height="7" rx="2" fill="#8F6A08" class="pj-sq" style="animation-delay:0.52s"/><rect x="295.1" y="188" width="15.9" height="7" rx="2" fill="#241E0E" class="pj-sq" style="animation-delay:0.56s"/><rect x="315.0" y="188" width="15.9" height="7" rx="2" fill="#4E3A07" class="pj-sq" style="animation-delay:0.59s"/><rect x="334.9" y="188" width="15.9" height="7" rx="2" fill="#D9A10B" class="pj-sq" style="animation-delay:0.63s"/><rect x="354.9" y="188" width="15.9" height="7" rx="2" fill="#4E3A07" class="pj-sq" style="animation-delay:0.66s"/><rect x="374.8" y="188" width="15.9" height="7" rx="2" fill="#241E0E" class="pj-sq" style="animation-delay:0.70s"/><rect x="394.7" y="188" width="15.9" height="7" rx="2" fill="#8F6A08" class="pj-sq" style="animation-delay:0.73s"/><rect x="414.6" y="188" width="15.9" height="7" rx="2" fill="#241E0E" class="pj-sq" style="animation-delay:0.77s"/><rect x="434.6" y="188" width="15.9" height="7" rx="2" fill="#D9A10B" class="pj-sq" style="animation-delay:0.80s"/><rect x="454.5" y="188" width="15.9" height="7" rx="2" fill="#8F6A08" class="pj-sq" style="animation-delay:0.84s"/><rect x="474.4" y="188" width="15.9" height="7" rx="2" fill="#4E3A07" class="pj-sq" style="animation-delay:0.87s"/><rect x="494.4" y="188" width="15.9" height="7" rx="2" fill="#241E0E" class="pj-sq" style="animation-delay:0.91s"/><rect x="514.3" y="188" width="15.9" height="7" rx="2" fill="#8F6A08" class="pj-sq" style="animation-delay:0.94s"/><rect x="534.2" y="188" width="15.9" height="7" rx="2" fill="#D9A10B" class="pj-sq" style="animation-delay:0.98s"/><rect x="554.1" y="188" width="15.9" height="7" rx="2" fill="#4E3A07" class="pj-sq" style="animation-delay:1.01s"/><rect x="574.1" y="188" width="15.9" height="7" rx="2" fill="#8F6A08" class="pj-sq" style="animation-delay:1.05s"/></g>
+  
+</svg>

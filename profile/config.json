@@ -1,0 +1,121 @@
+{
+  "username": "amrit-11022007",
+  "mode": "dark",
+  "name": "Amrit",
+  "role": "System Engineer, Full stack developer",
+  "location": "Delhi, India",
+  "photo": "Amrit.jpeg",
+  "photoCrop": {
+    "x": 0.16,
+    "y": 0.05,
+    "size": 0.68
+  },
+  "theme": {
+    "light": {
+      "card": "#FCF8EC",
+      "border": "#E8DEC0",
+      "text": "#1E1808",
+      "muted": "#726549",
+      "surface": "#F4EDD6",
+      "squares": ["#EFE7D0", "#FDE68A", "#F5B81C", "#C98500", "#7D5000"],
+      "portrait": ["#EFE7D0", "#F5DC8A", "#E5B42E", "#C2880A", "#956104", "#633D01", "#351F00"]
+    },
+    "dark": {
+      "card": "#141108",
+      "border": "#2E2612",
+      "text": "#FCF8EC",
+      "muted": "#ADA183",
+      "surface": "#1C180C",
+      "squares": ["#241E0E", "#4E3A07", "#8F6A08", "#D9A10B", "#FFE14D"],
+      "portrait": ["#241E0E", "#3D300C", "#634B0B", "#8F6A08", "#BE8E0A", "#E6B81A", "#FFE666"]
+    }
+  },
+  "about": [
+    {
+      "message": "viper: building a compiler with LLVM",
+      "date": "Dec 2026"
+    },
+    {
+      "message": "compiler: lexing, parsing, IR & codegen",
+      "date": "2026"
+    }
+  ],
+  "stack": [
+    { "name": "C++", "icon": "cplusplus" },
+    { "name": "C", "icon": "c" },
+    { "name": "LLVM", "icon": "llvm" },
+    { "name": "Python", "icon": "python" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "React", "icon": "react" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "Node.js", "icon": "nodedotjs" },
+    { "name": "Express", "icon": "express" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "Redis", "icon": "redis" },
+    { "name": "MongoDB", "icon": "mongodb" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Git", "icon": "git" },
+    { "name": "Neovim", "icon": "neovim" }
+  ],
+  "projects": [
+    {
+      "repo": "rubix",
+      "description": "A simple Unix shell written in C++ with the help of OS APIs.",
+      "language": "C++",
+      "tags": ["C++", "POSIX"],
+      "url": "https://github.com/amrit-11022007/rubix"
+    },
+    {
+      "repo": "watchtower",
+      "description": "Synced from GitHub when fetched.",
+      "language": "",
+      "tags": ["github"],
+      "url": "https://github.com/amrit-11022007/watchtower"
+    },
+    {
+      "repo": "Ecommerce",
+      "description": "Full-stack ecommerce website.",
+      "language": "TypeScript",
+      "tags": ["Next.js", "Express", "MySQL", "Redis"],
+      "url": "https://github.com/amrit-11022007/Ecommerce"
+    },
+    {
+      "repo": "viper",
+      "description": "A toy compiler made with LLVM.",
+      "language": "C++",
+      "tags": ["C++", "LLVM"],
+      "url": "https://github.com/amrit-11022007/viper"
+    }
+  ],
+  "links": [
+    {
+      "label": "LinkedIn",
+      "handle": "amrit-raj-yadav",
+      "icon": "linkedin",
+      "url": "https://www.linkedin.com/in/amrit-raj-yadav-b07293378/"
+    },
+    {
+      "label": "Instagram",
+      "handle": "@a.r.yadav2007",
+      "icon": "instagram",
+      "url": "https://www.instagram.com/a.r.yadav2007?igsh=MTBqdGppNHU0dHp0NQ=="
+    },
+    {
+      "label": "Codeforces",
+      "handle": "im.mortal",
+      "icon": "codeforces",
+      "url": "https://codeforces.com/profile/im.mortal"
+    },
+    {
+      "label": "Email",
+      "handle": "rajamrit4a09@gmail.com",
+      "icon": "mail",
+      "url": "mailto:rajamrit4a09@gmail.com"
+    }
+  ],
+  "footer": {
+    "command": "git push origin main",
+    "status": "Everything up-to-date"
+  }
+}
